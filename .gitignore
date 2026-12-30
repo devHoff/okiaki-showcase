@@ -1,0 +1,11 @@
+# Showcase only: everything is ignored unless it is listed here.
+*
+!.gitignore
+!README.md
+!COPYRIGHT.md
+!media/
+!media/.gitkeep
+!media/*.png
+!media/*.jpg
+!media/*.gif
+!media/*.mp4
