@@ -6,8 +6,7 @@
 
 > **This is a showcase repository.** It describes the product and contains no source code. The okiaki codebase is private.
 
-<!-- PLACEHOLDER 1: HERO. Replace the block below with: <img src="media/hero.png" alt="okiaki whiteboard during a lesson" width="100%"> -->
-> 🖼️ **[PLACEHOLDER 1: hero screenshot]** The whiteboard mid-lesson, with the teacher visible. File: `media/hero.png`
+<img src="media/hero.jpg" alt="The okiaki character walking up the steps of a university campus lined with yellow trees" width="100%">
 
 ## The problem
 
@@ -106,8 +105,7 @@ okiaki is built by **Arthur Hoffmann** ([@devHoff](https://github.com/devHoff)).
 
 If you are a recruiter or a technical founder and want to know more, I'm happy to walk you through the product.
 
-<!-- PLACEHOLDER 5: CONTACT. Replace the line below with a LinkedIn link or a public email address. -->
-> ✉️ **[PLACEHOLDER 5: contact link]**
+Contact: [contato@okiaki.com](mailto:contato@okiaki.com)
 
 ## Copyright
 
